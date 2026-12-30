@@ -84,6 +84,10 @@
   }
 
   function andar(passo) {
+    // Clique durante a janela de assentamento deixa o indice em cima do clone: se somar em
+    // cima dele, o passo seguinte sai da faixa e a janela fica sem slide nenhum (medido no
+    // clique a cada 120 ms: i chegou a -7). Resolve o clone antes de somar.
+    acertarClone();
     ir(i + passo);
     if (semMovimento()) {
       acertarClone();
