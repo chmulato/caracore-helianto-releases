@@ -4,8 +4,9 @@ Quatro slides 1200x630 em docs/assets/img/, mesma proporcao e moldura do bloco
 superior (o cartao social og-helianto-1200x630.png): campo verde-musgo em degrade
 (#2f3a1c nas bordas -> #4a5a2a ao centro), margens generosas, arte vetorial flat em
 creme #f4f6ee com realces brancos #ffffff, olivo #8a9a5b so como acento decorativo.
-Masters gerados em 1792x1024 e recortados ao centro para 1200x630 (bancada
-D:\tmp\ferias-build\helianto_carousel.py). Paleta obrigatoria respeitada; zero mencao
+Masters gerados em 1792x1024 e recortados ao centro para 1200x630 por mestre de
+bancada que mora fora do repo, como manda a regra da casa. Paleta obrigatoria
+respeitada; zero mencao
 aos quatro termos vedados pela ordem do dono (dois de implementacao, um de medida, um
 de posicionamento).
 
