@@ -36,16 +36,28 @@ O despacho de registro dizia que o arquivo «permanece por referência de `docs/
 - A única ocorrência da string `styles.css` no repo é **comentário**: `docs/assets/caracore-tokens.css:69` — «Aliases legados (styles.css existente)». O instrumento antigo contou esse comentário como carga; a régua hoje só conta `href`/`src`.
 - Ficam também sem carregador `docs/wiki/assets/css/wiki.css` (23.432 B) e `docs/wiki/assets/css/wiki-unified.css` (1.706 B), superfície fora deste lote.
 
-Decisão: **nenhum dos três foi removido** — a remoção é decisão do dono, não conserto de passagem. Registro a dívida órfã medida, não a apago.
+Decisão **R3 do laudo READ-ONLY, 30/12/2026 — limpeza autorizada pelo dono**: os três foram removidos no commit
+deste registro (`git rm`, caminho por caminho) — **47.689 B** fora da cerca (`styles.css` 22.551 + `wiki.css`
+23.432 + `wiki-unified.css` 1.706). Consequências medidas depois da remoção: 0 referência residual em `docs/`,
+`README.md`, `Caddyfile`, `nginx.conf`, `docker-compose.prod.yml`, `docs/robots.txt`, `docs/manifest.webmanifest`
+e `docs/sitemap.xml`; sobrou só o comentário de `docs/assets/caracore-tokens.css:69`, que é prosa de histórico e
+não carga; os dois diretórios que ficaram vazios (`docs/wiki/assets/css`, `docs/assets/images`) foram retirados
+do disco — o git não rastreia diretório, então um clone limpo já não os tinha. **Achado nomeado, fora deste
+lote:** `docs/wiki/index.html` e `docs/wiki/projeto-helianto.html` não carregam **nenhum** stylesheet (só o
+`canonical` para `wiki.caracore.com.br/projeto-helianto.html`) e `docs/wiki/assets/js/wiki.js` não injeta CSS —
+eram páginas sem pele antes e continuam sem; isso é dívida da wiki, não do corte.
+
+**R1 (30/12/2026):** histórico **não** reescrito — nenhum `--amend` foi aplicado, as três mensagens ficam como
+foram gravadas e a régua que vale para a cifra do vendor é a tabela do §1 acima.
 
 ### 4. Classe fóssil `breadcrumb` (sai no commit deste registro)
 
-As 4 páginas carregavam `class="breadcrumb …"`, copiada do molde do PDV. A regra `.breadcrumb` só existe no `styles.css` **órfão**, então o token não pintava nada. Mesmo instrumento no doador: `caracore-pdv-rust-releases/docs/index.html:33` traz o mesmo token e o doador **não tem** `styles.css` — é fóssil dele também, não regressão desta casa. O token sai das 4 páginas no mesmo commit desta
+As 4 páginas carregavam `class="breadcrumb …"`, copiada do molde do PDV. A regra `.breadcrumb` só existia no `docs/assets/css/styles.css`, que nenhuma página carregava (e que R3 removeu), então o token não pintava nada. Mesmo instrumento no doador: `caracore-pdv-rust-releases/docs/index.html:33` traz o mesmo token e o doador **não tem** `styles.css` — é fóssil dele também, não regressão desta casa. O token sai das 4 páginas no mesmo commit desta
 nota; o visual não muda (a trilha já era composta pelas utilidades).
 
 ### 5. Instrumentos retificados antes de fechar
 
-- O censo de classes conferia contra a **união** dos 12 CSS do repo; hoje confere contra a **cadeia que a página carrega** (`href` resolvido + `<style>` inline). Foi assim que a classe morta apareceu: 4 ocorrências → 0. Variante de breakpoint/hover é tratada à parte: **0** classes com variante sem seletor (no-op).
+- O censo de classes conferia contra a **união** dos CSS do repo (12 arquivos na época do lote, **9** depois do corte R3); hoje confere contra a **cadeia que a página carrega** (`href` resolvido + `<style>` inline). Foi assim que a classe morta apareceu: 4 ocorrências → 0. Variante de breakpoint/hover é tratada à parte: **0** classes com variante sem seletor (no-op).
 - A isenção de alvo de toque era por nome de classe (`.breadcrumb`); hoje é estrutural — `display: inline` com irmão de texto na mesma linha, ou link dentro de `<p>`, ou `<li>` com conteúdo misto. **Controle positivo:** forçar os links da trilha a `display:block` a 390 px devolve exatamente **2** alvos abaixo de 44 px; sem o plantio, 0.
 - Régua de ausência com controle positivo no mesmo instrumento: o doador PDV, na mesma régua, dá **32** alvos abaixo do piso e **2** ofensores de overflow; a vitrine fecha **0/0**.
 
@@ -54,11 +66,11 @@ nota; o visual não muda (a trilha já era composta pelas utilidades).
 1. `og-helianto-1200x630.png` e `fa-solid-900.woff2`: binários — CR no meio são bytes de dados e não há LF final. `docs/assets/vendor/tailwind.css`: cópia de paridade byte com o doador, sem LF final (trocar o byte quebraria a paridade).
 2. Links de prosa (frase, trilha institucional, linha legal do rodapé) ficam fora do piso de 44 px pela exceção *inline* da WCAG 2.5.8, contados à parte do zero de controles discretos.
 3. `docs/feedback/index.html` está fora do `sitemap.xml`: o `canonical` dele (`:9`) aponta para `canal-feedback.html`, que também é o canonical de `docs/canal-feedback.html:9`. Os **4** itens do mapa (`/`, `download.html`, `canal-feedback.html`, `manual/index.html`) estão com `lastmod` **2026-12-30** e os 4 resolvem em arquivo existente.
-4. `docs/assets/css/styles.css`, `docs/wiki/assets/css/wiki.css` e `wiki-unified.css`: órfãos medidos, mantidos por decisão pendente do dono (§3).
+4. ~~`docs/assets/css/styles.css`, `docs/wiki/assets/css/wiki.css` e `wiki-unified.css`: órfãos medidos, mantidos por decisão pendente do dono (§3).~~ **Fechado em R3 (30/12/2026):** os três saíram do repo (§3), então a exceção deixa de existir; o registro anterior fica riscado, não apagado.
 
 ### 7. Estado e como re-medir
 
-Commits locais sobre `f145903`, **0 atras × 3 frente**, **0 etiquetas** local e remoto, **sem push** — a página publicada ainda é o blob do pai (`/` servido = 20.062 B `1a3912ee35a7` == `f145903:docs/index.html`).
+Commits locais sobre `f145903`, **0 atras × 4 frente**, **0 etiquetas** local e remoto, **sem push** — a página publicada ainda é o blob do pai (`/` servido = 20.062 B `1a3912ee35a7` == `f145903:docs/index.html`). Check-out curto do Helianto Validator: `git log --oneline f145903..HEAD` dá os quatro commits e a árvore fica limpa (`git status --short` vazio).
 
 ```
 git -C /d/onedrive/dev/caracore-helianto-releases status --short
