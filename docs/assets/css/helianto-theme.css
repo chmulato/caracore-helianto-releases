@@ -1,0 +1,148 @@
+/* Helianto Condominium — tema da vitrine (branco + verde-musgo) sobre portal-style.css.
+   Mesma base das lojas Cara Core: layout e utilitários vêm de portal-style.css e do subset
+   Tailwind vendorizado; aqui moram só as cores desta linha e os remapeamentos dela.
+
+   Os tokens re-declaram os nomes de assets/caracore-tokens.css, que segue azul porque o
+   manual em docs/manual/ continua lendo aquele arquivo. Assim a vitrine veste musgo sem
+   re-corescer o manual. Cada par de texto foi medido em luminância relativa: o único
+   abaixo de 4,5:1 é --cc-accent (3,06:1 no branco, 2,54:1 no --cc-bg-muted), por isso ele
+   é decorativo e nunca tinta de texto normal. */
+
+:root {
+  /* Rampa da marca: alimenta .brand-bg, .gradient-bg e .step-number do portal-style.css. */
+  --brand-a: #4a5a2a;
+  --brand-b: #3d4a22;
+  --brand-c: #2f3a1c;
+  --green: #4a5a2a;
+  --green2: #5f7437;
+  --grad-a: #4a5a2a;
+  --grad-b: #2f3a1c;
+
+  --cc-primary: #4a5a2a;            /* 7,53:1 no branco */
+  --cc-primary-hover: #3d4a22;      /* 9,54:1 */
+  --cc-primary-dark: #2f3a1c;       /* 12,05:1 com branco */
+  --cc-primary-light: #5f7437;      /* 5,20:1 no branco; 4,32:1 no --cc-bg-muted: só texto grande */
+  --cc-secondary: #556b2f;          /* 5,95:1 */
+  --cc-accent: #8a9a5b;             /* decorativo: 3,06:1 no branco — nunca texto normal */
+  --cc-accent-hover: #4a5a2a;
+  --cc-accent-warm: #92400e;        /* 7,09:1 no branco */
+
+  --cc-bg: #f4f6ee;
+  --cc-bg-muted: #e7ecdd;
+  --cc-surface: #ffffff;
+
+  --cc-text: #1f2a17;               /* 14,98:1 no branco */
+  --cc-text-body: #3a4632;          /* 9,99:1 no branco, 8,30:1 no --cc-bg-muted */
+  --cc-text-muted: #5b6b52;         /* 5,72:1 no branco, 4,75:1 no --cc-bg-muted */
+
+  --cc-border-input: #5b6b52;       /* 5,72:1 no branco */
+  --cc-ring: rgba(74, 90, 42, 0.35);
+
+  /* O token é a sombra inteira, não só o rgba: evolution-status.css:171 usa
+     box-shadow: var(--cc-shadow-primary) direto no botão flutuante de feedback. */
+  --cc-shadow-primary: 0 4px 14px rgba(74, 90, 42, 0.25);
+}
+
+/* Tipografia da casa no lugar do Inter que o portal-style.css declara: esta vitrine serve
+   Montserrat e Source Sans 3 (assets/fonts/); o Inter não faz parte deste pacote. */
+body {
+  font-family: var(--cc-font-body, "Source Sans 3", "Segoe UI", Arial, sans-serif);
+  background: var(--cc-bg);
+  color: var(--cc-text-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--cc-font-heading, "Montserrat", "Segoe UI", Tahoma, sans-serif);
+}
+
+/* Tinta de titulo so onde ha superficie clara. No heroi (e no rodape) o texto vem escuro
+   sobre o gradiente e some: la quem manda e a cor herdada do bloco (text-white). */
+main h1, main h2, main h3, main h4, main h5, main h6 { color: var(--cc-text); }
+
+/* O subset vendorizado traz as tintas emerald das outras lojas; aqui elas vestem musgo.
+   Valem por ordem: o tema entra depois do tailwind.css no <head>. */
+.text-emerald-600,
+.text-emerald-700 { color: var(--cc-primary); }
+.text-emerald-800 { color: var(--cc-primary-hover); }
+.hover\:text-emerald-700:hover { color: var(--cc-primary-hover); }
+.border-emerald-300 { border-color: #c3d1a6; }
+.border-emerald-500 { border-color: var(--cc-primary); }
+.hover\:bg-emerald-50:hover { background: var(--cc-bg-muted); }
+
+/* Botões da marca — mesma estrutura das lojas (PDV, Hub, CSO), tinta desta linha.
+   Branco sobre o gradiente: 7,53:1 no ponto inicial e 12,05:1 no final, sem vão abaixo do piso. */
+.cta-btn { background: linear-gradient(135deg, var(--cc-primary) 0%, var(--cc-primary-dark) 100%); }
+.cta-btn:hover { background: var(--cc-primary-hover); }
+.cta-link { color: var(--cc-text-body); }
+.cta-link:hover { color: var(--cc-primary); }
+.focus-ring:focus { outline: none; box-shadow: 0 0 0 3px var(--cc-ring); }
+
+.portal-hero.hel-hero { box-shadow: 0 24px 60px var(--cc-shadow-primary); }
+
+/* Faixa fixa de status abaixo do cabeçalho — mesma função da .pilot-strip das lojas.
+   Texto #1f2a17 sobre #e7ecdd: 12,44:1. A linha usa a tinta de borda, não o acento. */
+.pilot-strip {
+  background: var(--cc-bg-muted);
+  border-bottom: 1px solid var(--cc-border-input);
+  color: var(--cc-text);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+@media (min-width: 640px) {
+  .pilot-strip { font-size: 0.8125rem; }
+}
+
+/* Pé escuro das lojas, amarrado à cor da marca para não ficar fora da paleta. */
+.hel-footer { border-top: 3px solid var(--cc-primary); }
+
+/* Marcador do item que é observação, não conquista. O em continua enfase sem puxar
+   italico: o subset vendorizado nao traz a utilidade not-italic. */
+.hel-note {
+  color: var(--cc-accent-warm);
+  font-style: normal;
+}
+
+/* Bordas de entrada e anel de foco na cor da marca. */
+:where(input, select, textarea) { border-color: var(--cc-border-input); }
+
+:where(input, select, textarea):focus {
+  outline: none;
+  border-color: var(--cc-primary);
+  box-shadow: 0 0 0 3px var(--cc-ring);
+}
+
+/* Alvo de toque: piso de 44 px para os controles discretos abaixo de 1200 px e de 24 px
+   no desktop (WCAG 2.5.8 e convenção da casa). Fica de fora o que a própria WCAG trata
+   como inline: link dentro de frase ou de item de lista misto, trilha de navegação e
+   linha legal do rodapé, todos medidos e nomeados no laudo. */
+#mobile-menu a,
+.selo-badge,
+#mobile-menu-button,
+footer ul a,
+.evo-feedback-btn,
+main h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+
+#mobile-menu-button { min-width: 24px; }
+
+@media (max-width: 1199px) {
+  #mobile-menu a,
+  .selo-badge,
+  #mobile-menu-button,
+  footer ul a,
+  .evo-feedback-btn,
+  main h3 a {
+    min-height: 44px;
+  }
+
+  #mobile-menu a,
+  footer ul a { padding-inline: 0.5rem; }
+
+  #mobile-menu-button { min-width: 44px; }
+
+  footer ul { margin-block: 0.25rem; }
+}

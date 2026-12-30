@@ -1,0 +1,19 @@
+{
+  "name": "Helianto Condominium — Vitrine",
+  "short_name": "Helianto",
+  "description": "Gestão condominial local-first em desenvolvimento pela Cara Core Informática. GA público previsto para 29/12/2029. Hoje: só templates de infraestrutura.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6ee",
+  "theme_color": "#4a5a2a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "assets/brand/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
