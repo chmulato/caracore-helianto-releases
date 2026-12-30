@@ -1,6 +1,6 @@
 # Avaliação da Infraestrutura
 
-> **Antes de começar:** os templates não contêm o aplicativo Helianto Condominium. Eles permitem avaliar o desenho de deploy (rede, proxy e banco). Uso em produção só após a v1.0.0 (30/12/2029).
+> **Antes de começar:** os templates não contêm o aplicativo Helianto Condominium. Eles permitem avaliar o desenho de deploy (rede, proxy e banco). Uso em produção só após a v1.0.0 (29/12/2029).
 
 ## Requisitos Mínimos
 

@@ -3,29 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Helianto Condominium — em desenvolvimento, lançamento 30/12/2029 | Cara Core Informática</title>
-    <meta name="description" content="Helianto Condominium é um sistema de gestão condominial em desenvolvimento pela Cara Core Informática, com GA público previsto para 30/12/2029. Hoje há apenas templates de infraestrutura para avaliação técnica.">
+    <title>Helianto Condominium — gestão condominial local-first, em desenvolvimento | Cara Core Informática</title>
+    <meta name="description" content="Helianto Condominium é a gestão condominial local-first da Cara Core Informática: roda no computador do síndico, sem mensalidade obrigatória. GA público previsto para 29/12/2029. Hoje há apenas templates de infraestrutura para avaliação técnica.">
+    <meta name="author" content="Cara Core Informática">
+    <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://helianto.caracore.com.br/">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Cara Core Informática">
-    <meta property="og:title" content="Helianto Condominium — em desenvolvimento, lançamento 30/12/2029">
-    <meta property="og:description" content="Sistema de gestão condominial em desenvolvimento. GA público previsto para 30/12/2029. Hoje: apenas templates de infraestrutura para avaliação técnica.">
+    <meta property="og:site_name" content="Helianto Condominium">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Helianto Condominium — gestão condominial local-first, em desenvolvimento">
+    <meta property="og:description" content="Roda no computador do síndico, sem mensalidade obrigatória. GA público previsto para 29/12/2029. Hoje: apenas templates de infraestrutura para avaliação técnica.">
     <meta property="og:url" content="https://helianto.caracore.com.br/">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta property="og:image" content="https://helianto.caracore.com.br/assets/img/og-helianto-1200x630.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#4a5a2a">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+    <link rel="manifest" href="manifest.webmanifest">
     <link rel="stylesheet" href="assets/caracore-tokens.css">
     <link rel="stylesheet" href="assets/caracore-core-typography.css">
-    <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="stylesheet" href="assets/caracore-institutional-components.css">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/portal-style.css">
     <link rel="stylesheet" href="assets/evolution-status/evolution-status.css">
+    <link rel="stylesheet" href="assets/vendor/tailwind.css">
+    <link rel="stylesheet" href="assets/css/helianto-theme.css">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Helianto Condominium",
         "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Linux (VPS ou nuvem privada)",
+        "operatingSystem": "Windows 10/11 x64, Linux, macOS",
         "softwareVersion": "em desenvolvimento",
-        "releaseNotes": "Em desenvolvimento. GA público da v1.0.0 previsto para 30/12/2029.",
+        "releaseNotes": "Em desenvolvimento. Ainda não há release do aplicativo. GA público da v1.0.0 previsto para 29/12/2029.",
         "url": "https://helianto.caracore.com.br/",
         "publisher": {
             "@type": "Organization",
@@ -36,267 +48,385 @@
     }
     </script>
 </head>
-<body class="cc-i-page">
-    <div class="wrapper">
-        <nav class="breadcrumb" aria-label="Navegação">
-            <a href="https://www.caracore.com.br/">Cara Core Informática</a>
-            <span> · </span>
-            <a href="https://www.caracore.com.br/portfolio.html#caracore-helianto" rel="noopener">Portfólio</a>
-            <span> · </span>
-            <span>Helianto Condominium — Loja</span>
+<body class="smooth-scroll">
+    <nav class="breadcrumb container mx-auto px-4 sm:px-6 lg:px-8 pt-3 text-sm text-gray-600" aria-label="Navegação institucional">
+        <a href="https://www.caracore.com.br/" class="hover:text-emerald-700">Cara Core Informática</a>
+        <span> · </span>
+        <a href="https://www.caracore.com.br/portfolio.html#caracore-helianto" rel="noopener" class="hover:text-emerald-700">Portfólio</a>
+        <span> · </span>
+        <span class="text-gray-900">Helianto Condominium</span>
+    </nav>
+
+    <header class="portal-header bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8" aria-label="Menu da vitrine">
+            <div class="flex justify-between items-center gap-3 py-3">
+                <a href="index.html" class="flex items-center space-x-3 min-w-0">
+                    <img src="assets/brand/favicon.svg" alt="" width="48" height="48" class="w-12 h-12 rounded-lg shrink-0" aria-hidden="true">
+                    <div class="min-w-0">
+                        <p class="text-base sm:text-xl font-bold text-gray-900 leading-tight xl:whitespace-nowrap">Helianto Condominium</p>
+                        <div class="flex flex-wrap items-center gap-2 mt-1">
+                            <span class="selo selo-previa">EM DESENVOLVIMENTO</span>
+                            <span class="text-xs text-gray-600">Gestão condominial local-first · GA previsto 29/12/2029</span>
+                        </div>
+                    </div>
+                </a>
+                <button id="mobile-menu-button" class="xl:hidden text-gray-700 p-2 shrink-0" aria-label="Abrir menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+            </div>
+            <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white border-t border-gray-100 shadow-lg p-4 flex-col gap-3 xl:static xl:flex xl:bg-transparent xl:border-0 xl:shadow-none xl:p-0 xl:pb-3 xl:flex-row xl:flex-wrap xl:items-center xl:justify-center xl:gap-x-5 xl:gap-y-2">
+                <a href="index.html" aria-current="page" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Início</a>
+                <a href="#recursos" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Recursos</a>
+                <a href="#planos" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Planos</a>
+                <a href="#roadmap" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Roadmap</a>
+                <a href="download.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Templates</a>
+                <a href="canal-feedback.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Falar com a Cara Core</a>
+                <a href="mailto:suporte@caracore.com.br?subject=Lista%20de%20interesse%20%E2%80%94%20Helianto%20Condominium" class="cta-link text-sm font-medium transition">Quero ser avisado do lançamento</a>
+                <a href="#planos" class="cta-btn text-white px-6 py-2 rounded-lg font-semibold hover:shadow-lg transition text-center">Ver os planos</a>
+            </div>
         </nav>
-
-        <main>
-        <section class="helianto-banner helianto-banner--official" aria-label="Status do lançamento">
-            <p class="helianto-banner-label">Lançamento previsto</p>
-            <p class="helianto-banner-text">Lançamento oficial da v1.0.0 previsto para <strong>30 de dezembro de 2029</strong>. Hoje publicamos apenas templates de infraestrutura (Docker Compose, Caddy, Nginx) para avaliação técnica — <strong>ainda não há release do aplicativo</strong>.</p>
-        </section>
-
-        <section class="hero-cta" aria-label="O que é o Helianto Condominium?">
-            <p class="hero-label">Em breve no catálogo · SaaS condominial self-hosted</p>
-            <p class="helianto-status-line"><span class="helianto-status-pill">Em desenvolvimento</span> <span class="helianto-status-text">GA público previsto: 30/12/2029</span></p>
-            <h1 class="hero-title">Soberania de dados e integridade contábil para a gestão de condomínios.</h1>
-            <p class="hero-desc">O <strong>Helianto Condominium</strong> está em desenvolvimento pela Cara Core Informática. O objetivo é uma plataforma que respeite a complexidade contábil e a privacidade de dados, com arquitetura voltada ao controle de custos e à integridade dos números — sem caixas-pretas.</p>
-
-            <div class="helianto-countdown">
-                <span class="helianto-countdown-label">Dias até o GA previsto</span>
-                <span id="countdown">—</span>
-            </div>
-
-            <div class="cta-buttons">
-                <a href="mailto:suporte@caracore.com.br?subject=Lista%20de%20interesse%20%E2%80%94%20Helianto%20Condominium" class="cta-btn cta-btn-primary">Quero ser avisado do lançamento</a>
-                <a href="#roadmap" class="cta-btn cta-btn-secondary">Acompanhar o roadmap</a>
-                <a href="canal-feedback.html" class="cta-btn cta-btn-secondary">Falar com a Cara Core</a>
-            </div>
-            <p class="tagline">Sem promessa de acesso antecipado: a lista de interesse recebe apenas os avisos de lançamento. Preço e planos: a definir.</p>
-
-            <p class="hero-tagline">Benefícios que estamos construindo:</p>
-            <div class="hero-pillars">
-                <div class="hero-pillar-item hero-pillar-item--blue">
-                    <strong>🔐 Controle dos dados</strong>
-                    <span>Arquitetura desenhada para hospedagem na sua própria infraestrutura, sem dependência de terceiros para operar.</span>
-                </div>
-                <div class="hero-pillar-item hero-pillar-item--green">
-                    <strong>⚡ Interface web responsiva</strong>
-                    <span>Front em Web Components com interface responsiva — em desenvolvimento.</span>
-                </div>
-                <div class="hero-pillar-item hero-pillar-item--amber">
-                    <strong>💰 Financeiro auditável</strong>
-                    <span>Rateios automáticos, fundos segmentados e conciliação em uma base contábil única — em validação.</span>
-                </div>
-            </div>
-        </section>
-
-        <section class="section-block">
-            <h3>Por que um produto de 2029 já tem vitrine?</h3>
-            <p>Publicamos cedo para validar requisitos com administradoras e síndicos e mostrar o roadmap com transparência. A Cara Core desenvolve um produto pesado por vez.</p>
-        </section>
-
-        <section class="helianto-banner helianto-banner--sovereignty" aria-label="Política institucional">
-            <p class="helianto-banner-label">Soberania de Dados</p>
-            <p class="helianto-banner-text">O desenho do produto parte do princípio de que os dados são do cliente: a aplicação está prevista para rodar na infraestrutura local (VPS) do condomínio ou em qualquer provedor de nuvem, mantendo o controle da operação.</p>
-        </section>
-
-        <section class="section-block">
-            <h2>Para quem o Helianto Condominium está sendo desenhado?</h2>
-            <p class="text-muted">Perfis que orientam os requisitos do produto — todos em desenvolvimento.</p>
-            <div class="audience-grid">
-                <div class="audience-card">
-                    <h4>Administradoras</h4>
-                    <p>Operação de vários condomínios com separação de dados por tenant e geração de relatórios contábeis padronizados.</p>
-                </div>
-                <div class="audience-card">
-                    <h4>Síndicos Profissionais</h4>
-                    <p>Prestação de contas com relatórios de receitas e despesas auditáveis, previstos para consulta a qualquer momento.</p>
-                </div>
-                <div class="audience-card">
-                    <h4>Condomínios Autogeridos</h4>
-                    <p>Rateio, avisos e emissão de BolePix sem a complexidade de sistemas inflados.</p>
-                </div>
-                <div class="audience-card">
-                    <h4>Empresas de Tecnologia</h4>
-                    <p>SaaS self-hosted, com decisão sobre onde hospedar e previsibilidade de custo de infraestrutura.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="section-block-alt">
-            <h3>Por trás do código: por que criamos o Helianto Condominium?</h3>
-            <p class="text-muted">Síndicos e administradoras perdem horas tentando conciliar dados inconsistentes provenientes de sistemas obsoletos. Receber três versões diferentes do mesmo relatório contábil é uma dor real que gera desconfiança. O Helianto Condominium foi desenhado para atacar esse problema com um motor financeiro determinístico, segregação de fundos e automação de alertas. A engenharia deve simplificar a governança, não trazer insegurança.</p>
-        </section>
-
-        <section class="section-block">
-            <h2>Recursos em desenvolvimento</h2>
-            <p class="text-muted">Módulos previstos por áreas críticas de operação. Nenhum deles está disponível para uso em produção hoje.</p>
-            <div class="features-container">
-                <div class="feature-block-card feature-block-card--blue">
-                    <span class="badge-theme badge-security">Segurança &amp; Soberania</span>
-                    <h3>🔐 Isolamento de dados</h3>
-                    <ul>
-                        <li>
-                            <strong>Multi-tenant em PostgreSQL:</strong> separação de dados de moradores e boletos por condomínio via contexto de tenant. <em>Objetivo: evitar vazamento cruzado de dados confidenciais.</em>
-                        </li>
-                        <li>
-                            <strong>PrivacyGuard (LGPD Shield):</strong> higienização de telefones e CPFs e tratamento de IPs nos logs. <em>Desenhado para apoiar a conformidade com a LGPD.</em>
-                        </li>
-                        <li>
-                            <strong>Hospedagem própria (self-hosted):</strong> previsão de execução em VPS ou nuvem privada. <em>A base de dados fica sob o controle do cliente.</em>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="feature-block-card feature-block-card--green">
-                    <span class="badge-theme badge-finance">Financeiro &amp; Cobrança</span>
-                    <h3>💰 Integridade contábil</h3>
-                    <ul>
-                        <li>
-                            <strong>Motor de rateio dinâmico:</strong> cotas por fração ideal ou divisão igualitária. <em>Objetivo: reduzir erros de cálculo e divergências no fechamento mensal.</em>
-                        </li>
-                        <li>
-                            <strong>Juros &amp; multas automáticos:</strong> multa fixa de 2% e juros pro rata die de 1% ao mês, em linha com o Código Civil brasileiro.
-                        </li>
-                        <li>
-                            <strong>Régua de cobrança e alertas:</strong> lembretes automáticos pré e pós-vencimento. <em>Desenhado para apoiar a redução da inadimplência ativa.</em>
-                        </li>
-                        <li>
-                            <strong>BolePix nativo:</strong> pagamento via Pix ou boleto. <em>Objetivo: reduzir taxas de cobrança bancária e acelerar a conciliação de caixa.</em>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="feature-block-card feature-block-card--amber">
-                    <span class="badge-theme badge-infra">Engenharia &amp; Infra</span>
-                    <h3>⚙️ Base técnica</h3>
-                    <ul>
-                        <li>
-                            <strong>Base técnica:</strong> Java 25 (LTS) e Spring Boot 4.0.6. <em>Estabilidade operacional e atualizações previsíveis.</em>
-                        </li>
-                        <li>
-                            <strong>Orquestração de contêineres:</strong> templates de Docker Compose, Caddy (SSL automático) e Nginx já publicados para avaliação técnica.
-                        </li>
-                        <li>
-                            <strong>Cobertura de testes de 81%:</strong> suíte de validação via JaCoCo — medição interna, a atualizar.
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section class="diferencial-raro-box">
-            <h3>O que o Helianto Condominium se propõe a fazer diferente</h3>
-            <p>Enquanto o mercado condominial oferece sistemas legados pesados ou gateways de pagamento centralizados com taxas ocultas, o Helianto Condominium é desenhado em torno de três diferenciais de engenharia:</p>
-            <ul>
-                <li><strong>Isolamento de contexto por tenant:</strong> bloqueios de contexto (ThreadLocal) previstos para impedir que uma consulta misture dados entre tenants diferentes.</li>
-                <li><strong>Limpeza nos logs (PrivacyGuard - LGPD Shield):</strong> objetivo de impedir que dados sensíveis de morador sejam gravados em texto claro nos arquivos de log.</li>
-                <li><strong>Soberania de código:</strong> previsão de operação online ou offline sob controle técnico direto do cliente, sem dependência de infraestrutura de terceiros.</li>
-            </ul>
-        </section>
-
-        <section class="section-block">
-            <h3>Especificações técnicas previstas</h3>
-            <p>O Helianto Condominium está sendo construído sobre <strong>Java 25 LTS</strong>, <strong>Spring Boot 4.0.6</strong> e <strong>PostgreSQL multi-tenant</strong>, com <strong>81% de cobertura de testes</strong> via JaCoCo (medição interna, a atualizar).</p>
-            <div class="specs-grid">
-                <div class="spec-item">
-                    <strong>Plataforma:</strong><br>Nuvem Privada / VPS Linux
-                </div>
-                <div class="spec-item">
-                    <strong>Arquitetura:</strong><br>API-first / Web Components (interface responsiva)
-                </div>
-                <div class="spec-item">
-                    <strong>Banco de Dados:</strong><br>PostgreSQL com tenant context
-                </div>
-                <div class="spec-item">
-                    <strong>Deploy:</strong><br>Docker Compose + Caddy / Nginx
-                </div>
-            </div>
-        </section>
-
-        <section class="section-block" id="roadmap">
-            <h2>Roadmap até 2029</h2>
-            <p class="text-muted">O que já existe e o que vem até o GA público. Onde não há data definida, está marcado como "a definir".</p>
-
-            <div class="roadmap-split">
-                <div class="roadmap-panel roadmap-panel--exists">
-                    <h3>O que já existe (jun/2026)</h3>
-                    <ul class="content-list">
-                        <li>API e componentes web dos módulos contábeis.</li>
-                        <li>Templates de deploy (compose, Caddyfile, nginx.conf) publicados.</li>
-                    </ul>
-                </div>
-                <div class="roadmap-panel roadmap-panel--next">
-                    <h3>O que vem</h3>
-                    <ul class="content-list">
-                        <li>Testes de segurança local (sprint atual) — em desenvolvimento.</li>
-                        <li>Automação de BolePix — em desenvolvimento.</li>
-                        <li>Rateio, juros e régua de cobrança — em desenvolvimento.</li>
-                        <li>PrivacyGuard — em desenvolvimento.</li>
-                        <li>Multi-tenant — em desenvolvimento.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-date">Jun/2026</div>
-                    <strong>Fundação: API, web components e templates de deploy</strong>
-                    <p>Módulos contábeis compilados e interface web responsiva implementados; templates de deploy publicados.</p>
-                    <span class="status-tag status-tag--done">Concluído</span>
-                </div>
-                <div class="timeline-item pending">
-                    <div class="timeline-date">2026 — sprint atual</div>
-                    <strong>Testes de segurança local</strong>
-                    <p>Verificação de integridade, testes de firewall e automação de BolePix.</p>
-                    <span class="status-tag status-tag--now">Em andamento</span>
-                </div>
-                <div class="timeline-item pending">
-                    <div class="timeline-date">2027</div>
-                    <strong>a definir</strong>
-                    <p>Escopo e marcos de 2027 serão publicados quando definidos.</p>
-                    <span class="status-tag status-tag--planned">Planejado</span>
-                </div>
-                <div class="timeline-item pending">
-                    <div class="timeline-date">2028</div>
-                    <strong>a definir</strong>
-                    <p>O ciclo de Agent da Cara Core está dedicado ao CSO Transportes.</p>
-                    <span class="status-tag status-tag--planned">Planejado</span>
-                </div>
-                <div class="timeline-item pending">
-                    <div class="timeline-date">2029 — ano civil</div>
-                    <strong>Ciclo principal de desenvolvimento do Helianto Condominium</strong>
-                    <p>Desenvolvimento do Helianto Condominium na Cara Core, depois do CSO Transportes.</p>
-                    <span class="status-tag status-tag--planned">Planejado</span>
-                </div>
-                <div class="timeline-item pending">
-                    <div class="timeline-date">30/12/2029</div>
-                    <strong>GA público: release v1.0.0 de produção</strong>
-                    <p>Lançamento oficial da versão de produção.</p>
-                    <span class="status-tag status-tag--target">Previsto</span>
-                </div>
-            </div>
-
-            <p class="note">Datas intermediárias, beta e piloto serão publicadas aqui quando definidas. Fonte: <a href="https://www.caracore.com.br/planning.html">planning.html</a> · <a href="https://www.caracore.com.br/ecosistema.html#roadmap">roadmap do ecossistema</a>.</p>
-        </section>
-
-        <section class="section-block">
-            <h3>Arquivos do projeto</h3>
-            <ul class="content-list">
-                <li><strong>Oficina de Desenvolvimento:</strong> repositório de desenvolvimento fechado da Cara Core Informática</li>
-                <li><strong>Templates de infraestrutura:</strong> <a href="download.html">avaliação técnica (Docker Compose, Caddy, Nginx)</a> — não contêm o aplicativo</li>
-                <li><strong>Wiki do projeto:</strong> <a href="https://wiki.caracore.com.br/projeto-helianto.html">documentação de arquitetura e segurança</a></li>
-            </ul>
-        </section>
-
-        </main>
-        <footer class="helianto-footer">
-            <p class="footer-legal">Cara Core Informática · CNPJ 23.969.028/0001-37 · <a href="https://www.caracore.com.br/">www.caracore.com.br</a> · <a href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a></p>
-            <p class="footer-links"><a href="https://www.caracore.com.br/portfolio.html#caracore-helianto" rel="noopener">Portfólio</a> · <a href="https://www.caracore.com.br/ecosistema.html#roadmap" rel="noopener">Ecossistema</a> · <a href="https://www.caracore.com.br/planning.html" rel="noopener">Planning</a> · <a href="https://wiki.caracore.com.br/projeto-helianto.html" rel="noopener">Wiki do projeto</a></p>
-        </footer>
+    </header>
+    <div class="pilot-strip" role="note">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-2 text-center">
+            Produto em desenvolvimento: ainda não há release do aplicativo. Hoje publicamos só os templates de infraestrutura (Docker Compose, Caddy, Nginx) para avaliação técnica.
+        </div>
     </div>
 
-    <script src="assets/js/main.js?v=20261030-helianto-2029"></script>
+    <section class="portal-hero hel-hero brand-bg text-white py-12 md:py-16">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center">
+                <div class="flex justify-center mb-4"><span class="selo selo-previa">EM DESENVOLVIMENTO</span></div>
+                <p class="text-sm uppercase tracking-wide text-green-100 mb-3">Em breve no catálogo · gestão condominial local-first (roda no seu computador)</p>
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight">
+                    Soberania de dados e integridade contábil para a gestão de condomínios.
+                </h1>
+                <p class="text-lg md:text-xl text-green-50 mb-6">
+                    O <strong>Helianto Condominium</strong> está sendo construído pela Cara Core Informática para respeitar a complexidade contábil e a privacidade dos dados: o caixa do condomínio roda no computador da administração, com arquitetura voltada ao controle de custos e à integridade dos números — sem caixas-pretas.
+                </p>
+
+                <div class="inline-flex items-center gap-3 rounded-lg border-2 border-white px-5 py-3 mb-6">
+                    <span class="text-xs uppercase tracking-wide text-green-100">Dias até o GA previsto</span>
+                    <span id="countdown" class="text-xl font-extrabold text-white">—</span>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                    <a href="mailto:suporte@caracore.com.br?subject=Lista%20de%20interesse%20%E2%80%94%20Helianto%20Condominium" class="inline-flex items-center justify-center bg-white text-emerald-700 px-8 py-4 rounded-lg font-bold text-lg hover:bg-emerald-50 transition shadow-lg">
+                        Quero ser avisado do lançamento
+                    </a>
+                    <a href="#planos" class="inline-flex items-center justify-center border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white/10 transition">
+                        Ver os planos
+                    </a>
+                </div>
+                <p class="mt-5 text-sm text-green-100">
+                    Sem promessa de acesso antecipado: a lista de interesse recebe apenas os avisos de lançamento. O modelo comercial está aberto em <a href="#planos" class="underline hover:text-white">Planos</a> — edição local gratuita e suporte opcional.
+                </p>
+
+                <p class="text-sm uppercase tracking-wide text-green-100 mt-6 mb-3">Benefícios que estamos construindo</p>
+                <div class="grid md:grid-cols-3 gap-4 text-left">
+                    <div>
+                        <p class="text-base font-bold text-white mb-1"><i class="fas fa-desktop text-green-100 mr-2" aria-hidden="true"></i>Roda no seu computador</p>
+                        <p class="text-sm text-green-100 leading-relaxed">Local-first: a operação do condomínio não depende de um servidor nosso para funcionar. Cópia e backup ficam sob controle do cliente.</p>
+                    </div>
+                    <div>
+                        <p class="text-base font-bold text-white mb-1"><i class="fas fa-code-branch text-green-100 mr-2" aria-hidden="true"></i>Interface web responsiva</p>
+                        <p class="text-sm text-green-100 leading-relaxed">Front em React com interface responsiva — em desenvolvimento sobre a base já compilada dos módulos contábeis.</p>
+                    </div>
+                    <div>
+                        <p class="text-base font-bold text-white mb-1"><i class="fas fa-chart-line text-green-100 mr-2" aria-hidden="true"></i>Financeiro auditável</p>
+                        <p class="text-sm text-green-100 leading-relaxed">Rateios automáticos, fundos segmentados e conciliação em uma base contábil única — em validação.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="page-shell">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl space-y-6">
+            <nav class="flex flex-wrap gap-2 justify-center" aria-label="Atalhos desta página">
+                <a href="#para-quem" class="selo-badge text-sm">Para quem</a>
+                <a href="#recursos" class="selo-badge text-sm">Recursos</a>
+                <a href="#diferencial" class="selo-badge text-sm">Diferenciais</a>
+                <a href="#planos" class="selo-badge text-sm">Planos</a>
+                <a href="#tecnologia" class="selo-badge text-sm">Tecnologia</a>
+                <a href="#roadmap" class="selo-badge text-sm">Roadmap</a>
+            </nav>
+
+            <section class="card p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">Por que um produto de 2029 já tem vitrine?</h2>
+                <p class="text-gray-700 leading-relaxed">Publicamos cedo para validar requisitos com administradoras e síndicos e mostrar o roadmap com transparência. A Cara Core desenvolve um produto pesado por vez — o ciclo principal do Helianto Condominium vem depois do CSO Transportes.</p>
+                <p class="text-sm text-gray-600 mt-3">Síndicos e administradoras perdem horas conciliando dados inconsistentes de sistemas obsoletos. Receber três versões diferentes do mesmo relatório contábil é uma dor real que gera desconfiança: o Helianto Condominium foi desenhado para atacar esse problema com um motor financeiro determinístico, segregação de fundos e automação de alertas. A engenharia deve simplificar a governança, não trazer insegurança.</p>
+            </section>
+
+            <section class="card p-6 md:p-8" id="para-quem">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">Para quem o Helianto Condominium está sendo desenhado</h2>
+                <p class="text-gray-600 mb-6">Perfis que orientam os requisitos do produto — todos em desenvolvimento.</p>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="rounded-xl border border-gray-200 bg-gray-50 p-5">
+                        <p class="font-semibold text-gray-900 mb-1">Administradoras</p>
+                        <p class="text-sm text-gray-700">Operação de vários condomínios com separação de dados por condomínio e relatórios contábeis padronizados.</p>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 bg-gray-50 p-5">
+                        <p class="font-semibold text-gray-900 mb-1">Síndicos profissionais</p>
+                        <p class="text-sm text-gray-700">Prestação de contas com relatórios de receitas e despesas auditáveis, previstos para consulta a qualquer momento.</p>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 bg-gray-50 p-5">
+                        <p class="font-semibold text-gray-900 mb-1">Condomínios autogeridos</p>
+                        <p class="text-sm text-gray-700">Rateio, avisos e emissão de BolePix sem a complexidade de sistemas inflados.</p>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 bg-gray-50 p-5">
+                        <p class="font-semibold text-gray-900 mb-1">Empresas de tecnologia</p>
+                        <p class="text-sm text-gray-700">Gestão condominial local-first: roda no computador da administração, com decisão sobre onde hospedar e previsibilidade de custo de infraestrutura.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card p-6 md:p-8" id="recursos">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">Recursos em desenvolvimento</h2>
+                <p class="text-gray-600 mb-6">Módulos previstos por áreas críticas de operação. Nenhum deles está disponível para uso em produção hoje.</p>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="rounded-xl border border-gray-200 p-6">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-2">Segurança &amp; soberania</p>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Isolamento de dados</h3>
+                        <ul class="space-y-3 text-sm text-gray-700 list-none">
+                            <li><strong>Banco local no modo local-first:</strong> no plano gratuito, a base fica no computador do síndico (SQLite, previsto). O modo multi-tenant em PostgreSQL fica para a evolução hospedada. <em class="hel-note">Objetivo: evitar vazamento cruzado de dados confidenciais.</em></li>
+                            <li><strong>PrivacyGuard (LGPD Shield):</strong> higienização de telefones e CPFs e tratamento de IPs nos logs. <em class="hel-note">Desenhado para apoiar a conformidade com a LGPD.</em></li>
+                            <li><strong>Roda na sua máquina:</strong> o aplicativo é previsto para o computador da administração; os templates para VPS e nuvem privada já estão publicados. <em class="hel-note">A base de dados fica sob o controle do cliente.</em></li>
+                        </ul>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-6">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-2">Financeiro &amp; cobrança</p>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Integridade contábil</h3>
+                        <ul class="space-y-3 text-sm text-gray-700 list-none">
+                            <li><strong>Motor de rateio dinâmico:</strong> cotas por fração ideal ou divisão igualitária. <em class="hel-note">Objetivo: reduzir erros de cálculo e divergências no fechamento mensal.</em></li>
+                            <li><strong>Juros &amp; multas automáticos:</strong> multa fixa de 2% e juros pro rata die de 1% ao mês, em linha com o Código Civil brasileiro.</li>
+                            <li><strong>Régua de cobrança e alertas:</strong> lembretes automáticos pré e pós-vencimento. <em class="hel-note">Desenhado para apoiar a redução da inadimplência ativa.</em></li>
+                            <li><strong>BolePix nativo:</strong> pagamento via Pix ou boleto. <em class="hel-note">Objetivo: reduzir taxas de cobrança e acelerar a conciliação de caixa.</em></li>
+                        </ul>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-6">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-2">Engenharia &amp; infra</p>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Base técnica</h3>
+                        <ul class="space-y-3 text-sm text-gray-700 list-none">
+                            <li><strong>Base técnica:</strong> Java 25 (LTS) e Spring Boot 4.0.6 no servidor de aplicação. <em class="hel-note">Estabilidade operacional e atualizações previsíveis.</em></li>
+                            <li><strong>Orquestração de contêineres:</strong> templates de Docker Compose, Caddy (SSL automático) e Nginx já publicados para avaliação técnica.</li>
+                            <li><strong>Portão de cobertura no build:</strong> o JaCoCo recorta o build se a cobertura de linha cair abaixo de 45% (<code>caracore-platform/pom.xml:40</code>). <em class="hel-note">É o piso medido, não um percentual de vitrine.</em></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card p-6 md:p-8" id="diferencial">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">O que o Helianto Condominium se propõe a fazer diferente</h2>
+                <p class="text-gray-700 mb-4">Enquanto o mercado condominial oferece sistemas legados pesados ou gateways de pagamento centralizados com taxas ocultas, o Helianto Condominium é desenhado em torno de três diferenciais de engenharia:</p>
+                <ul class="space-y-3 text-sm text-gray-700 list-none">
+                    <li><i class="fas fa-check text-emerald-600 mr-2" aria-hidden="true"></i><strong>Isolamento de tenant por contexto explícito:</strong> toda leitura passa o tenant na chamada e recusa o acesso que cruza de condomínio (<code>TenantContext</code>, <code>TenantIsolationException</code>) — sem estado escondido em contexto de thread.</li>
+                    <li><i class="fas fa-check text-emerald-600 mr-2" aria-hidden="true"></i><strong>Limpeza nos logs (PrivacyGuard - LGPD Shield):</strong> objetivo de impedir que dados sensíveis de morador sejam gravados em texto claro nos arquivos de log.</li>
+                    <li><i class="fas fa-check text-emerald-600 mr-2" aria-hidden="true"></i><strong>Soberania de código:</strong> previsão de operação online ou offline sob controle técnico direto do cliente, sem dependência de infraestrutura de terceiros.</li>
+                </ul>
+            </section>
+
+            <section class="card p-6 md:p-8" id="planos">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">Planos</h2>
+                <p class="text-gray-600 mb-6">Modelo anunciado antes do lançamento: o uso local é gratuito, o suporte é opcional e o modo hospedado ainda não tem preço. Nada aqui é cobrança em vigor — o produto não tem release.</p>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <article class="rounded-xl border-2 border-emerald-300 bg-white p-6 flex flex-col">
+                        <p class="text-xs uppercase tracking-wide text-emerald-700 font-semibold mb-1">Uso local · sem mensalidade</p>
+                        <h3 class="text-xl font-bold text-gray-900">Local-First (Grátis)</h3>
+                        <p class="text-3xl font-extrabold text-gray-900 my-2">R$ 0</p>
+                        <p class="text-sm text-gray-700 mb-4">O sistema roda no computador do síndico, com banco local (SQLite, previsto no GA). Sem mensalidade obrigatória.</p>
+                        <ul class="space-y-2 text-sm text-gray-700 list-none mb-5">
+                            <li><i class="fas fa-check text-emerald-600 mr-2" aria-hidden="true"></i>Rateio, boletos e prestação de contas na máquina local</li>
+                            <li><i class="fas fa-check text-emerald-600 mr-2" aria-hidden="true"></i>Cópia de segurança e hospedagem sob controle do cliente</li>
+                            <li><i class="fas fa-circle-info text-emerald-600 mr-2" aria-hidden="true"></i>Sem serviço de suporte incluído</li>
+                            <li><i class="fas fa-circle-info text-emerald-600 mr-2" aria-hidden="true"></i>Piso no GA previsto de 29/12/2029: ainda não há release</li>
+                        </ul>
+                        <a href="mailto:suporte@caracore.com.br?subject=Lista%20de%20interesse%20%E2%80%94%20Helianto%20Condominium" class="mt-auto inline-flex items-center justify-center cta-btn text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition">Entrar na lista de interesse</a>
+                    </article>
+                    <article class="rounded-xl border border-gray-200 bg-white p-6 flex flex-col">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1">Serviço opcional</p>
+                        <h3 class="text-xl font-bold text-gray-900">Suporte e Alterações</h3>
+                        <p class="text-3xl font-extrabold text-gray-900 my-2">R$ 79,90<span class="text-base font-semibold text-gray-700">/mês</span></p>
+                        <p class="text-sm text-gray-700 mb-4">Atendimento sob demanda para implantação, correções e ajustes de regra do condomínio. Você contrata quando precisa.</p>
+                        <ul class="space-y-2 text-sm text-gray-700 list-none mb-5">
+                            <li><i class="fas fa-check text-emerald-600 mr-2" aria-hidden="true"></i>Ajuda na implantação e na migração dos dados</li>
+                            <li><i class="fas fa-check text-emerald-600 mr-2" aria-hidden="true"></i>Alterações de regra: rateio, juros, régua de cobrança</li>
+                            <li><i class="fas fa-circle-info text-emerald-600 mr-2" aria-hidden="true"></i>Sem contrato de disponibilidade (SLA) publicado nesta vitrine</li>
+                        </ul>
+                        <a href="mailto:suporte@caracore.com.br?subject=Suporte%20Helianto%20Condominium" class="mt-auto inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-6 py-3 rounded-lg font-semibold hover:bg-emerald-50 transition">Falar sobre suporte</a>
+                    </article>
+                    <article class="rounded-xl border border-gray-200 bg-white p-6 flex flex-col">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1">Horizonte ~2031</p>
+                        <h3 class="text-xl font-bold text-gray-900">SaaS (hospedado)</h3>
+                        <p class="text-lg font-bold text-gray-700 my-2">Sem preço definido</p>
+                        <p class="text-sm text-gray-700 mb-4">Evolução opcional para operação hospedada e multi-tenant, quando houver demanda e estrutura para sustentá-la.</p>
+                        <ul class="space-y-2 text-sm text-gray-700 list-none mb-5">
+                            <li><i class="fas fa-check text-emerald-600 mr-2" aria-hidden="true"></i>Vários condomínios em uma implantação hospedada (PostgreSQL)</li>
+                            <li><i class="fas fa-check text-emerald-600 mr-2" aria-hidden="true"></i>Migração a partir da base local, sem trocar de sistema</li>
+                            <li><i class="fas fa-circle-info text-emerald-600 mr-2" aria-hidden="true"></i>Só entra na pauta depois do GA e de demanda confirmada</li>
+                        </ul>
+                        <a href="canal-feedback.html" class="mt-auto inline-flex items-center justify-center border-2 border-gray-300 text-gray-700 px-6 py-3 rounded-lg font-semibold hover:bg-gray-50 transition">Falar com a Cara Core</a>
+                    </article>
+                </div>
+                <p class="mt-6 text-sm text-gray-600">Preço de lançamento pode mudar até o GA: esta vitrine anuncia o modelo, não uma proposta comercial. <a href="canal-feedback.html" class="text-emerald-700 font-medium hover:underline">Canal de feedback</a> · <a href="#roadmap" class="text-emerald-700 font-medium hover:underline">Roadmap</a>.</p>
+            </section>
+
+            <section class="card p-6 md:p-8" id="tecnologia">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">Especificações técnicas previstas</h2>
+                <p class="text-gray-700 mb-6">O Helianto Condominium está sendo construído sobre <strong>Java 25 LTS</strong> e <strong>Spring Boot 4.0.6</strong>, com interface em <strong>React</strong> e portão de <strong>cobertura de linha mínima de 45%</strong> no build (JaCoCo). Os números abaixo são o desenho previsto, não um produto entregue.</p>
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1"><i class="fas fa-desktop mr-2" aria-hidden="true"></i>Plataforma</p>
+                        <p class="text-sm text-gray-700">Windows 10/11 x64, Linux e macOS (Java 25) — previsto</p>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1"><i class="fas fa-code-branch mr-2" aria-hidden="true"></i>Arquitetura</p>
+                        <p class="text-sm text-gray-700">API-first com interface web responsiva (React)</p>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1"><i class="fas fa-terminal mr-2" aria-hidden="true"></i>Banco de dados</p>
+                        <p class="text-sm text-gray-700">SQLite no modo local-first (previsto) · PostgreSQL 16 no modo hospedado (~2031)</p>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1"><i class="fas fa-network-wired mr-2" aria-hidden="true"></i>Deploy</p>
+                        <p class="text-sm text-gray-700">Docker Compose + Caddy / Nginx — templates publicados</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card p-6 md:p-8" id="roadmap">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">Roadmap até 2029</h2>
+                <p class="text-gray-600 mb-6">O que já existe e o que vem até o GA público. Onde não há data definida, está marcado como "a definir".</p>
+                <div class="grid md:grid-cols-2 gap-4 mb-6">
+                    <div class="rounded-xl border border-gray-200 bg-gray-50 p-5">
+                        <h3 class="text-lg font-bold text-gray-900 mb-3">O que já existe (jun/2026)</h3>
+                        <ul class="space-y-2 text-sm text-gray-700 list-disc pl-5">
+                            <li>API e componentes web dos módulos contábeis.</li>
+                            <li>Templates de deploy (compose, Caddyfile, nginx.conf) publicados.</li>
+                        </ul>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 bg-gray-50 p-5">
+                        <h3 class="text-lg font-bold text-gray-900 mb-3">O que vem</h3>
+                        <ul class="space-y-2 text-sm text-gray-700 list-disc pl-5">
+                            <li>Testes de segurança local (sprint atual) — em desenvolvimento.</li>
+                            <li>Automação de BolePix — em desenvolvimento.</li>
+                            <li>Rateio, juros e régua de cobrança — em desenvolvimento.</li>
+                            <li>PrivacyGuard — em desenvolvimento.</li>
+                            <li>Modo multi-tenant hospedado — em desenvolvimento.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1">Jun/2026</p>
+                        <p class="font-semibold text-gray-900 mb-1">Fundação: API, interface web e templates de deploy</p>
+                        <p class="text-sm text-gray-700 mb-3">Módulos contábeis compilados, interface web responsiva implementada e templates de deploy publicados.</p>
+                        <span class="selo selo-estavel">Concluído</span>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1">2026 — sprint atual</p>
+                        <p class="font-semibold text-gray-900 mb-1">Testes de segurança local</p>
+                        <p class="text-sm text-gray-700 mb-3">Verificação de integridade, testes de firewall e automação de BolePix.</p>
+                        <span class="selo selo-previa">Em andamento</span>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1">2027</p>
+                        <p class="font-semibold text-gray-900 mb-1">a definir</p>
+                        <p class="text-sm text-gray-700 mb-3">Escopo e marcos de 2027 serão publicados quando definidos.</p>
+                        <span class="selo selo-anterior">Planejado</span>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1">2028</p>
+                        <p class="font-semibold text-gray-900 mb-1">a definir</p>
+                        <p class="text-sm text-gray-700 mb-3">O ciclo de Agent da Cara Core está dedicado ao CSO Transportes.</p>
+                        <span class="selo selo-anterior">Planejado</span>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1">2029 — ano civil</p>
+                        <p class="font-semibold text-gray-900 mb-1">Ciclo principal de desenvolvimento</p>
+                        <p class="text-sm text-gray-700 mb-3">Desenvolvimento do Helianto Condominium na Cara Core, depois do CSO Transportes.</p>
+                        <span class="selo selo-anterior">Planejado</span>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1">29/12/2029</p>
+                        <p class="font-semibold text-gray-900 mb-1">GA público: release v1.0.0 de produção</p>
+                        <p class="text-sm text-gray-700 mb-3">Lançamento oficial da versão de produção.</p>
+                        <span class="selo selo-anterior">Previsto</span>
+                    </div>
+                </div>
+                <p class="mt-6 text-sm text-gray-600">Datas intermediárias, beta e piloto serão publicadas aqui quando definidas. Fonte: <a href="https://www.caracore.com.br/planning.html" class="text-emerald-700 font-medium hover:underline">planning.html</a> · <a href="https://www.caracore.com.br/ecosistema.html#roadmap" class="text-emerald-700 font-medium hover:underline">roadmap do ecossistema</a>.</p>
+            </section>
+
+            <section class="card p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">Arquivos do projeto</h2>
+                <ul class="space-y-2 text-sm text-gray-700 list-disc pl-5">
+                    <li><strong>Oficina de desenvolvimento:</strong> repositório de desenvolvimento fechado da Cara Core Informática.</li>
+                    <li><strong>Templates de infraestrutura:</strong> <a href="download.html" class="text-emerald-700 font-medium hover:underline">avaliação técnica (Docker Compose, Caddy, Nginx)</a> — não contêm o aplicativo.</li>
+                    <li><strong>Manual da vitrine:</strong> <a href="manual/index.html" class="text-emerald-700 font-medium hover:underline">infraestrutura, tenancy e proteção de dados</a>.</li>
+                    <li><strong>Wiki do projeto:</strong> <a href="https://wiki.caracore.com.br/projeto-helianto.html" rel="noopener" class="text-emerald-700 font-medium hover:underline">documentação de arquitetura e segurança</a>.</li>
+                </ul>
+            </section>
+
+            <section class="card p-6 md:p-8">
+                <div class="text-center max-w-2xl mx-auto">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-2">Quer acompanhar o lançamento?</h2>
+                    <p class="text-gray-600 mb-6">Sem demonstração e sem acesso antecipado: a lista de interesse recebe os avisos de lançamento, e o canal de feedback recebe requisitos e dúvidas técnicas.</p>
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                        <a href="mailto:suporte@caracore.com.br?subject=Lista%20de%20interesse%20%E2%80%94%20Helianto%20Condominium" class="inline-flex items-center justify-center cta-btn text-white px-8 py-4 rounded-lg font-bold text-lg hover:shadow-lg transition">Entrar na lista de interesse</a>
+                        <a href="canal-feedback.html" class="inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-emerald-50 transition">Falar com a Cara Core</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-300 py-12 hel-footer">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <p class="text-white font-bold mb-2">Helianto Condominium</p>
+                    <p class="text-sm text-gray-400 mb-3">Gestão condominial local-first em desenvolvimento pela Cara Core Informática: roda no computador da administração, com rateio, BolePix e prestação de contas auditável.</p>
+                    <p class="text-sm text-gray-400">Em desenvolvimento · GA público previsto para 29/12/2029 · ainda sem release do aplicativo.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-3">A vitrine</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#recursos" class="hover:text-white">Recursos em desenvolvimento</a></li>
+                        <li><a href="#planos" class="hover:text-white">Planos</a></li>
+                        <li><a href="#roadmap" class="hover:text-white">Roadmap até 2029</a></li>
+                        <li><a href="#tecnologia" class="hover:text-white">Especificações técnicas</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-3">Documentação</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="download.html" class="hover:text-white">Templates de infraestrutura</a></li>
+                        <li><a href="manual/index.html" class="hover:text-white">Manual da vitrine</a></li>
+                        <li><a href="https://wiki.caracore.com.br/projeto-helianto.html" rel="noopener" class="hover:text-white">Wiki do projeto</a></li>
+                        <li><a href="https://download.caracore.com.br/" rel="noopener" class="hover:text-white">Central de downloads</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-3">Contato</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="canal-feedback.html" class="hover:text-white">Canal de feedback</a></li>
+                        <li><a href="mailto:suporte@caracore.com.br?subject=Lista%20de%20interesse%20%E2%80%94%20Helianto%20Condominium" class="hover:text-white">Lista de interesse</a></li>
+                        <li><a href="mailto:suporte@caracore.com.br" class="hover:text-white">suporte@caracore.com.br</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-6 text-sm text-gray-400">
+                <p>&copy; 2024–2026 Cara Core Informática · CNPJ 23.969.028/0001-37 · <a href="https://www.caracore.com.br/" class="hover:text-white">www.caracore.com.br</a> · <a href="mailto:suporte@caracore.com.br" class="hover:text-white">suporte@caracore.com.br</a></p>
+                <p class="mt-2"><a href="https://www.caracore.com.br/portfolio.html#caracore-helianto" rel="noopener" class="hover:text-white">Portfólio</a> · <a href="https://www.caracore.com.br/ecosistema.html#roadmap" rel="noopener" class="hover:text-white">Ecossistema</a> · <a href="https://www.caracore.com.br/planning.html" rel="noopener" class="hover:text-white">Planning</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js?v=20261230-helianto-2029"></script>
+    <script>
+        var m=document.getElementById('mobile-menu-button'),n=document.getElementById('mobile-menu');
+        if(m&&n){m.addEventListener('click',function(){n.classList.toggle('hidden');n.classList.toggle('flex');m.setAttribute('aria-expanded',String(!n.classList.contains('hidden')));});}
+    </script>
     <div class="evo-feedback-fab">
         <a href="canal-feedback.html" class="evo-feedback-btn" aria-label="Falar com a Cara Core">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
             Falar com a Cara Core
         </a>
     </div>

@@ -5,81 +5,184 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Canal de Feedback — Helianto Condominium | Cara Core Informática</title>
     <meta name="description" content="Interesse, sugestões e parcerias do Helianto Condominium, produto em desenvolvimento pela Cara Core Informática. Contato por e-mail, WhatsApp ou Telegram.">
+    <meta name="author" content="Cara Core Informática">
     <link rel="canonical" href="https://helianto.caracore.com.br/canal-feedback.html">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Cara Core Informática">
+    <meta property="og:site_name" content="Helianto Condominium">
+    <meta property="og:locale" content="pt_BR">
     <meta property="og:title" content="Canal de Feedback — Helianto Condominium">
     <meta property="og:description" content="Interesse, sugestões e parcerias — produto em desenvolvimento. Contato por e-mail, WhatsApp ou Telegram.">
     <meta property="og:url" content="https://helianto.caracore.com.br/canal-feedback.html">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta property="og:image" content="https://helianto.caracore.com.br/assets/img/og-helianto-1200x630.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#4a5a2a">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+    <link rel="manifest" href="manifest.webmanifest">
     <link rel="stylesheet" href="assets/caracore-tokens.css">
     <link rel="stylesheet" href="assets/caracore-core-typography.css">
-    <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="stylesheet" href="assets/caracore-institutional-components.css">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/portal-style.css">
     <link rel="stylesheet" href="assets/evolution-status/evolution-status.css">
+    <link rel="stylesheet" href="assets/vendor/tailwind.css">
+    <link rel="stylesheet" href="assets/css/helianto-theme.css">
 </head>
-<body class="page-feedback cc-i-page">
-    <div class="wrapper">
-        <nav class="breadcrumb" aria-label="Navegação">
-            <a href="https://www.caracore.com.br/">Cara Core Informática</a>
-            <span> · </span>
-            <a href="https://www.caracore.com.br/portfolio.html#caracore-helianto" rel="noopener">Portfólio</a>
-            <span> · </span>
-            <a href="index.html">Helianto Condominium — Loja</a>
-            <span> · </span>
-            <span>Canal de Feedback</span>
+<body class="smooth-scroll">
+    <nav class="breadcrumb container mx-auto px-4 sm:px-6 lg:px-8 pt-3 text-sm text-gray-600" aria-label="Navegação institucional">
+        <a href="https://www.caracore.com.br/" class="hover:text-emerald-700">Cara Core Informática</a>
+        <span> · </span>
+        <a href="https://www.caracore.com.br/portfolio.html#caracore-helianto" rel="noopener" class="hover:text-emerald-700">Portfólio</a>
+        <span> · </span>
+        <a href="index.html" class="hover:text-emerald-700">Helianto Condominium</a>
+        <span> · </span>
+        <span class="text-gray-900">Canal de Feedback</span>
+    </nav>
+
+    <header class="portal-header bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8" aria-label="Menu da vitrine">
+            <div class="flex justify-between items-center gap-3 py-3">
+                <a href="index.html" class="flex items-center space-x-3 min-w-0">
+                    <img src="assets/brand/favicon.svg" alt="" width="48" height="48" class="w-12 h-12 rounded-lg shrink-0" aria-hidden="true">
+                    <div class="min-w-0">
+                        <p class="text-base sm:text-xl font-bold text-gray-900 leading-tight xl:whitespace-nowrap">Helianto Condominium</p>
+                        <div class="flex flex-wrap items-center gap-2 mt-1">
+                            <span class="selo selo-previa">EM DESENVOLVIMENTO</span>
+                            <span class="text-xs text-gray-600">Interesse, sugestões e parcerias</span>
+                        </div>
+                    </div>
+                </a>
+                <button id="mobile-menu-button" class="xl:hidden text-gray-700 p-2 shrink-0" aria-label="Abrir menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+            </div>
+            <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white border-t border-gray-100 shadow-lg p-4 flex-col gap-3 xl:static xl:flex xl:bg-transparent xl:border-0 xl:shadow-none xl:p-0 xl:pb-3 xl:flex-row xl:flex-wrap xl:items-center xl:justify-center xl:gap-x-5 xl:gap-y-2">
+                <a href="index.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Início</a>
+                <a href="index.html#recursos" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Recursos</a>
+                <a href="index.html#planos" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Planos</a>
+                <a href="download.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Templates</a>
+                <a href="canal-feedback.html" aria-current="page" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Falar com a Cara Core</a>
+                <a href="mailto:suporte@caracore.com.br?subject=Lista%20de%20interesse%20%E2%80%94%20Helianto%20Condominium" class="cta-link text-sm font-medium transition">Quero ser avisado do lançamento</a>
+                <a href="download.html" class="cta-btn text-white px-6 py-2 rounded-lg font-semibold hover:shadow-lg transition text-center">Ver os templates</a>
+            </div>
         </nav>
-        <header>
-            <h1>Canal de Feedback — Helianto Condominium</h1>
-            <p class="subtitle">Interesse, sugestões e parcerias — produto em desenvolvimento</p>
-        </header>
-        <main>
-        <section class="intro">
-            <p><strong>Este canal está aberto</strong> para quem quer acompanhar, opinar ou se preparar para o lançamento do Helianto Condominium.</p>
-            <p>Envie pelo <strong>WhatsApp</strong>, <strong>Telegram</strong> ou <strong>e-mail</strong>: dúvidas técnicas sobre os templates de infraestrutura (Docker/Caddy/Nginx), sugestões de requisitos (rateio, BolePix, PrivacyGuard) ou interesse em parceria técnica.</p>
-            <p><strong>Perfis que orientam o produto:</strong> administradora, síndico, condomínio autogerido e parceiro técnico.</p>
-            <p class="note">Não há demonstração nem release do aplicativo disponível. O GA público está previsto para 30/12/2029 e o preço será definido.</p>
-        </section>
-        <div class="no-phone">
+    </header>
+    <div class="pilot-strip" role="note">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-2 text-center">
             <strong>Não atendemos ligações telefônicas.</strong> Utilize apenas e-mail, WhatsApp ou Telegram.
         </div>
-        <section class="channels">
-            <div class="channel-card email">
-                <div class="icon">✉️</div>
-                <div class="title">E-mail — suporte@caracore.com.br</div>
-                <div class="desc">Assuntos sugeridos: &quot;Feedback Helianto Condominium&quot; para sugestões e &quot;Lista de interesse — Helianto Condominium&quot; para receber avisos de lançamento.</div>
-            </div>
-            <div class="channel-card whatsapp">
-                <div class="icon">💬</div>
-                <div class="title">WhatsApp — Cara Core Informática</div>
-                <div class="desc">Envie sua mensagem. Resposta em horário comercial. Não atendemos ligações telefônicas.</div>
-            </div>
-            <div class="channel-card telegram">
-                <div class="icon">✈️</div>
-                <div class="title">Telegram — Cara Core Informática</div>
-                <div class="desc">Canal de mensagens diretas com desenvolvedores e arquitetos do ecossistema Cara Core.</div>
-            </div>
-        </section>
-        <div class="lgpd">
-            <p><strong>Privacidade &amp; LGPD:</strong> Suas mensagens são tratadas de forma estritamente privada. Não compartilhamos dados com terceiros e respeitamos a integridade das suas comunicações.</p>
-        </div>
-        <nav class="feedback-back">
-            <a href="index.html" class="cta-btn cta-btn-secondary">← Voltar para apresentação</a>
-            <a href="download.html" class="cta-btn cta-btn-secondary">Templates de infraestrutura</a>
-            <a href="https://www.caracore.com.br/planning.html" class="cta-btn cta-btn-secondary" rel="noopener">Acompanhar o roadmap</a>
-        </nav>
-
-        </main>
-        <footer class="helianto-footer">
-            <p class="footer-legal">Cara Core Informática · CNPJ 23.969.028/0001-37 · <a href="https://www.caracore.com.br/">www.caracore.com.br</a> · <a href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a></p>
-            <p class="footer-links"><a href="https://www.caracore.com.br/portfolio.html#caracore-helianto" rel="noopener">Portfólio</a> · <a href="https://www.caracore.com.br/ecosistema.html#roadmap" rel="noopener">Ecossistema</a> · <a href="https://www.caracore.com.br/planning.html" rel="noopener">Planning</a> · <a href="https://wiki.caracore.com.br/projeto-helianto.html" rel="noopener">Wiki do projeto</a></p>
-        </footer>
     </div>
 
-    <script src="assets/js/main.js?v=20261030-helianto-2029"></script>
+    <section class="portal-hero hel-hero brand-bg text-white py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center">
+                <p class="text-sm uppercase tracking-wide text-green-100 mb-3">Ouvido aberto antes do lançamento</p>
+                <h1 class="text-3xl sm:text-4xl font-bold mb-4 leading-tight">Canal de Feedback</h1>
+                <p class="text-lg text-green-50 mb-6">Interesse, sugestões e parcerias — produto em desenvolvimento. Este canal está aberto para quem quer acompanhar, opinar ou se preparar para o lançamento do Helianto Condominium.</p>
+                <div class="flex flex-wrap gap-2 justify-center">
+                    <span class="selo-badge text-sm">Dúvidas de infraestrutura</span>
+                    <span class="selo-badge text-sm">Requisitos de produto</span>
+                    <span class="selo-badge text-sm">Parceria técnica</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="page-shell">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-3xl space-y-6">
+            <section class="card p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">O que enviar por aqui</h2>
+                <ul class="space-y-2 text-sm text-gray-700 list-disc pl-5">
+                    <li>Dúvidas técnicas sobre os templates de infraestrutura (Docker, Caddy, Nginx).</li>
+                    <li>Sugestões de requisitos: rateio, BolePix, régua de cobrança, PrivacyGuard.</li>
+                    <li>Interesse em parceria técnica ou em receber os avisos de lançamento.</li>
+                </ul>
+                <p class="mt-4 text-sm text-gray-600"><strong>Perfis que orientam o produto:</strong> administradora, síndico, condomínio autogerido e parceiro técnico.</p>
+            </section>
+
+            <section class="card p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">Canais</h2>
+                <div class="space-y-3">
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1">E-mail</p>
+                        <h3 class="text-lg font-bold text-gray-900 mb-1"><a href="mailto:suporte@caracore.com.br" class="text-emerald-700 hover:underline">suporte@caracore.com.br</a></h3>
+                        <p class="text-sm text-gray-700">Assuntos sugeridos: &quot;Feedback Helianto Condominium&quot; para sugestões e &quot;Lista de interesse — Helianto Condominium&quot; para receber avisos de lançamento. Resposta em horário comercial.</p>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1">WhatsApp</p>
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">WhatsApp — Cara Core Informática</h3>
+                        <p class="text-sm text-gray-700">Envie sua mensagem. Resposta em horário comercial. Não atendemos ligações telefônicas.</p>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 p-5">
+                        <p class="text-xs uppercase tracking-wide text-gray-600 font-semibold mb-1">Telegram</p>
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Telegram — Cara Core Informática</h3>
+                        <p class="text-sm text-gray-700">Canal de mensagens diretas com desenvolvedores e arquitetos do ecossistema Cara Core.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2"><i class="fas fa-circle-info text-emerald-600 mr-2" aria-hidden="true"></i>Estado do produto e privacidade</h2>
+                <p class="text-gray-700 mb-4"><strong>Não há demonstração nem release do aplicativo disponível.</strong> O GA público está previsto para 29/12/2029. O modelo comercial já está aberto na vitrine: edição local gratuita, suporte opcional de R$ 79,90/mês e modo hospedado sem preço definido — <a href="index.html#planos" class="text-emerald-700 font-medium hover:underline">ver os planos</a>.</p>
+                <p class="text-sm text-gray-600"><strong>Privacidade &amp; LGPD:</strong> suas mensagens são tratadas de forma estritamente privada. Não compartilhamos dados com terceiros e respeitamos a integridade das suas comunicações.</p>
+            </section>
+
+            <section class="card p-6 md:p-8">
+                <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                    <a href="index.html" class="inline-flex items-center justify-center cta-btn text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition">Voltar para a apresentação</a>
+                    <a href="download.html" class="inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-6 py-3 rounded-lg font-semibold hover:bg-emerald-50 transition">Templates de infraestrutura</a>
+                    <a href="https://www.caracore.com.br/planning.html" rel="noopener" class="inline-flex items-center justify-center border-2 border-gray-300 text-gray-700 px-6 py-3 rounded-lg font-semibold hover:bg-gray-50 transition">Acompanhar o roadmap</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-300 py-12 hel-footer">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <p class="text-white font-bold mb-2">Helianto Condominium</p>
+                    <p class="text-sm text-gray-400 mb-3">Gestão condominial local-first em desenvolvimento pela Cara Core Informática: roda no computador da administração.</p>
+                    <p class="text-sm text-gray-400">Em desenvolvimento · GA público previsto para 29/12/2029.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-3">A vitrine</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html#recursos" class="hover:text-white">Recursos em desenvolvimento</a></li>
+                        <li><a href="index.html#planos" class="hover:text-white">Planos</a></li>
+                        <li><a href="index.html#roadmap" class="hover:text-white">Roadmap até 2029</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-3">Documentação</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="download.html" class="hover:text-white">Templates de infraestrutura</a></li>
+                        <li><a href="manual/index.html" class="hover:text-white">Manual da vitrine</a></li>
+                        <li><a href="https://wiki.caracore.com.br/projeto-helianto.html" rel="noopener" class="hover:text-white">Wiki do projeto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-3">Contato</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="mailto:suporte@caracore.com.br?subject=Lista%20de%20interesse%20%E2%80%94%20Helianto%20Condominium" class="hover:text-white">Lista de interesse</a></li>
+                        <li><a href="mailto:suporte@caracore.com.br" class="hover:text-white">suporte@caracore.com.br</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-6 text-sm text-gray-400">
+                <p>Cara Core Informática · CNPJ 23.969.028/0001-37 · <a href="https://www.caracore.com.br/" class="hover:text-white">www.caracore.com.br</a> · <a href="mailto:suporte@caracore.com.br" class="hover:text-white">suporte@caracore.com.br</a></p>
+                <p class="mt-2"><a href="https://www.caracore.com.br/portfolio.html#caracore-helianto" rel="noopener" class="hover:text-white">Portfólio</a> · <a href="https://www.caracore.com.br/ecosistema.html#roadmap" rel="noopener" class="hover:text-white">Ecossistema</a> · <a href="https://www.caracore.com.br/planning.html" rel="noopener" class="hover:text-white">Planning</a> · <a href="https://wiki.caracore.com.br/projeto-helianto.html" rel="noopener" class="hover:text-white">Wiki do projeto</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js?v=20261230-helianto-2029"></script>
+    <script>
+        var m=document.getElementById('mobile-menu-button'),n=document.getElementById('mobile-menu');
+        if(m&&n){m.addEventListener('click',function(){n.classList.toggle('hidden');n.classList.toggle('flex');m.setAttribute('aria-expanded',String(!n.classList.contains('hidden')));});}
+    </script>
     <div class="evo-feedback-fab">
         <a href="canal-feedback.html" class="evo-feedback-btn" aria-label="Falar com a Cara Core">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
             Falar com a Cara Core
         </a>
     </div>
