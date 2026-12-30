@@ -1,0 +1,52 @@
+# Prompts do carrossel da vitrine Helianto Condominium (30/12/2026)
+
+Quatro slides 1200x630 em docs/assets/img/, mesma proporcao e moldura do bloco
+superior (o cartao social og-helianto-1200x630.png): campo verde-musgo em degrade
+(#2f3a1c nas bordas -> #4a5a2a ao centro), margens generosas, arte vetorial flat em
+creme #f4f6ee com realces brancos #ffffff, olivo #8a9a5b so como acento decorativo.
+Masters gerados em 1792x1024 e recortados ao centro para 1200x630 (bancada
+D:\tmp\ferias-build\helianto_carousel.py). Paleta obrigatoria respeitada; zero mencao
+aos quatro termos vedados pela ordem do dono (dois de implementacao, um de medida, um
+de posicionamento).
+
+## helianto-carousel-01-local-first-1200x630.png
+Flat vector editorial slide, dark moss-green gradient field (#2f3a1c edges, #4a5a2a
+center), generous even margins, no border. Composition: simple desktop monitor
+containing a database cylinder icon, a backup disk with a small shield-and-check, a
+subtle apartment building silhouette, and a small cloud outline crossed out by a
+dashed line (no mandatory cloud). Cream (#f4f6ee) line art, white highlights, muted
+olive (#8a9a5b) thin decorative accents only. Landscape, short title zone upper-left,
+illustration center-right. Text verbatim: title "LOCAL-FIRST" bold white uppercase;
+subline "SQLite + backup local" cream; footer wordmark "Helianto Condominium" muted
+olive. No photorealism, no invented UI screenshots, no people, no flags, no watermark.
+
+## helianto-carousel-02-integridade-1200x630.png
+Same field and framing. Composition: a balanced scale resting over an open ledger;
+beside it an apartment building diagram split into fraction segments like a pie
+chart, and two small coin stacks. Text verbatim: title "INTEGRIDADE CONTABIL" (com
+acento no A) bold white uppercase; subline "rateio por fracao ideal" (com cedilha e
+til) cream; chips "NUMERIC(15,2)" e "NUMERIC(15,4)" em monospace creme; footer
+wordmark "Helianto Condominium" muted olive. Mesmas restricoes do slide 01.
+
+## helianto-carousel-03-suporte-1200x630.png
+Same field and framing. Composition: magnifying glass over a gear (diagnostics), a
+shield with a circular restore arrow (backup), and a small headset outline
+(support) as three light pictogram groups; one small price tag shape. Text
+verbatim: title "SUPORTE OPCIONAL" bold white uppercase; price tag "R$ 79,90/mes"
+(com circunflexo no e) white; footer wordmark "Helianto Condominium" muted olive.
+Mesmas restricoes do slide 01.
+
+## helianto-carousel-04-evolucao-1200x630.png
+Same field and framing. Composition: short upward path from a solid local database
+cylinder (solid cream lines, anchored on a small building outline with a small
+sun-with-rays emblem) toward a DASHED-outline database and a DASHED cloud (both
+clearly optional), with a small milestone flag on the path. Text verbatim: title
+"EVOLUCAO PRESERVADA" (com cedilha e til) bold white uppercase; flag label "2031"
+cream; footer wordmark "Helianto Condominium" muted olive. Cloud e banco hospedado
+somente em traco tracejado (caminho opcional). Mesmas restricoes do slide 01.
+
+## Contraste medido (WCAG, tinta x fundo da paleta)
+- branco #ffffff: 12,05:1 sobre #2f3a1c · 9,54:1 sobre #3d4a22 · 7,53:1 sobre #4a5a2a
+- creme #f4f6ee: 11,05:1 · 8,75:1 · 6,91:1
+- olivo #8a9a5b (apenas decorativo): 3,93:1 · 3,11:1 · 2,46:1 — abaixo de 4,5:1,
+  por isso usado so no wordmark decorativo de rodape, nunca em texto informativo.

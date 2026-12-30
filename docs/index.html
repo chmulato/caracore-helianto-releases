@@ -29,6 +29,7 @@
     <link rel="stylesheet" href="assets/evolution-status/evolution-status.css">
     <link rel="stylesheet" href="assets/vendor/tailwind.css">
     <link rel="stylesheet" href="assets/css/helianto-theme.css">
+    <link rel="stylesheet" href="assets/css/carousel.css?v=20261230-helianto-2029">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -141,6 +142,7 @@
     <main class="page-shell">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl space-y-6">
             <nav class="flex flex-wrap gap-2 justify-center" aria-label="Atalhos desta página">
+                <a href="#vitrine" class="selo-badge text-sm">Compromissos</a>
                 <a href="#para-quem" class="selo-badge text-sm">Para quem</a>
                 <a href="#recursos" class="selo-badge text-sm">Recursos</a>
                 <a href="#diferencial" class="selo-badge text-sm">Diferenciais</a>
@@ -148,6 +150,67 @@
                 <a href="#tecnologia" class="selo-badge text-sm">Tecnologia</a>
                 <a href="#roadmap" class="selo-badge text-sm">Roadmap</a>
             </nav>
+
+            <section class="card p-6 md:p-8" id="vitrine">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">Os quatro compromissos do Helianto Condominium</h2>
+                <p class="text-sm text-gray-600 mb-5">Quatro slides na ordem em que o produto está sendo construído. As setas, os pontos e o arrasto na horizontal giram a faixa nos dois sentidos, sem salto entre o último e o primeiro.</p>
+
+                <div class="hel-car" id="carrossel" role="group" aria-roledescription="carrossel" aria-label="Compromissos do Helianto Condominium em quatro slides">
+                    <div class="hel-car-view">
+                        <ul class="hel-car-list">
+                            <li class="hel-car-slide" role="group" aria-roledescription="slide" aria-label="1 de 4: local-first, edição gratuita">
+                                <figure class="hel-car-fig">
+                                    <div class="hel-car-frame">
+                                        <img src="assets/img/helianto-carousel-01-local-first-1200x630.png" width="1200" height="630" loading="eager" decoding="async" alt="Slide verde-musgo com o título LOCAL-FIRST e a linha «SQLite + backup local»: à direita, um monitor com um banco de dados, um disco de backup com escudo e um prédio, e uma nuvem riscada mostrando que a nuvem não é obrigatória.">
+                                    </div>
+                                    <figcaption class="hel-car-cap"><strong>Local-first, R$ 0.</strong> O caixa do condomínio roda no computador da administração, com backup sob controle do cliente — sem mensalidade obrigatória.</figcaption>
+                                </figure>
+                            </li>
+                            <li class="hel-car-slide" role="group" aria-roledescription="slide" aria-label="2 de 4: integridade contábil">
+                                <figure class="hel-car-fig">
+                                    <div class="hel-car-frame">
+                                        <img src="assets/img/helianto-carousel-02-integridade-1200x630.png" width="1200" height="630" loading="lazy" decoding="async" alt="Slide verde-musgo com o título INTEGRIDADE CONTÁBIL e a linha «rateio por fração ideal»: uma balança sobre um livro-razão aberto, um prédio dividido em fatias, duas pilhas de moedas e as etiquetas NUMERIC(15,2) e NUMERIC(15,4).">
+                                    </div>
+                                    <figcaption class="hel-car-cap"><strong>Integridade contábil.</strong> Rateio pela fração ideal exata, com dinheiro em <code>NUMERIC(15,2)</code> e medidas em <code>NUMERIC(15,4)</code> — o mesmo número em qualquer tela.</figcaption>
+                                </figure>
+                            </li>
+                            <li class="hel-car-slide" role="group" aria-roledescription="slide" aria-label="3 de 4: suporte opcional">
+                                <figure class="hel-car-fig">
+                                    <div class="hel-car-frame">
+                                        <img src="assets/img/helianto-carousel-03-suporte-1200x630.png" width="1200" height="630" loading="lazy" decoding="async" alt="Slide verde-musgo com o título SUPORTE OPCIONAL e três pictogramas — lupa sobre uma engrenagem, escudo com seta de restauração e um headset — ao lado da etiqueta de preço R$ 79,90/mês.">
+                                    </div>
+                                    <figcaption class="hel-car-cap"><strong>Suporte opcional, R$ 79,90/mês.</strong> Diagnóstico, restauração de backup e atendimento, contratados só se o condomínio quiser.</figcaption>
+                                </figure>
+                            </li>
+                            <li class="hel-car-slide" role="group" aria-roledescription="slide" aria-label="4 de 4: evolução preservada">
+                                <figure class="hel-car-fig">
+                                    <div class="hel-car-frame">
+                                        <img src="assets/img/helianto-carousel-04-evolucao-1200x630.png" width="1200" height="630" loading="lazy" decoding="async" alt="Slide verde-musgo com o título EVOLUÇÃO PRESERVADA: um caminho sai de um banco de dados sólido ao lado de um prédio com um sol, passa por uma bandeira marcada 2031 e segue tracejado até um banco de dados e uma nuvem, indicando o caminho opcional.">
+                                    </div>
+                                    <figcaption class="hel-car-cap"><strong>Evolução preservada, ~2031.</strong> O local-first continua sendo a base; o SaaS hospedado é horizonte previsto por volta de 2031, sem obrigação de migração.</figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="hel-car-nav">
+                        <button type="button" class="hel-car-btn" data-passo="-1" aria-label="Slide anterior">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+                        </button>
+                        <div class="hel-car-dots"></div>
+                        <button type="button" class="hel-car-btn" data-passo="1" aria-label="Próximo slide">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+                        </button>
+                        <button type="button" class="hel-car-btn" data-pausa aria-label="Pausar avanço automático" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5h3v14H8zM13 5h3v14h-3z"/></svg>
+                        </button>
+                    </div>
+
+                    <p class="hel-car-status" role="status" aria-live="polite">Slide 1 de 4</p>
+                </div>
+
+                <div class="hel-car-cta"><a href="#planos" class="cta-btn text-white px-6 py-2 rounded-lg font-semibold hover:shadow-lg transition text-center">Ver os planos</a></div>
+            </section>
 
             <section class="card p-6 md:p-8">
                 <h2 class="text-2xl font-bold text-gray-900 mb-2">Por que um produto de 2029 já tem vitrine?</h2>
@@ -420,6 +483,7 @@
     </footer>
 
     <script src="assets/js/main.js?v=20261230-helianto-2029"></script>
+    <script src="assets/js/carousel.js?v=20261230-helianto-2029"></script>
     <script>
         var m=document.getElementById('mobile-menu-button'),n=document.getElementById('mobile-menu');
         if(m&&n){m.addEventListener('click',function(){n.classList.toggle('hidden');n.classList.toggle('flex');m.setAttribute('aria-expanded',String(!n.classList.contains('hidden')));});}
